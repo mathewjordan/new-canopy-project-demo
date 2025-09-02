@@ -1,0 +1,30 @@
+{
+  "name": "@canopy-iiif/app",
+  "version": "0.5.1",
+  "description": "",
+  "private": true,
+  "main": "app/scripts/canopy-build.mjs",
+  "scripts": {
+    "build": "node app/scripts/canopy-build.mjs",
+    "dev": "node app/scripts/canopy-build.mjs",
+    "test": "echo \"No tests yet\" && exit 0",
+    "changeset": "changeset",
+    "version:packages": "node packages/helpers/version-bump.js",
+    "release": "node packages/helpers/guard-publish.js && changeset publish"
+  },
+  "dependencies": {
+    "@canopy-iiif/ui": "^0.5.1",
+    "@canopy-iiif/lib": "^0.5.1",
+    "@samvera/clover-iiif": "^3.0.0"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@changesets/cli": "^2.27.1",
+    "@mdx-js/mdx": "^3.1.0",
+    "@mdx-js/react": "^3.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "esbuild": "^0.21.4"
+  }
+}
